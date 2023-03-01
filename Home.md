@@ -1,10 +1,10 @@
 Cluster Software CI&CD  
-'''mermaid  
+ ```mermaid  
 graph TD;  
 turing--> integration;  
 dijkstra-->integration;  
 integration-->release;  
-'''
+```` 
 
 
   
